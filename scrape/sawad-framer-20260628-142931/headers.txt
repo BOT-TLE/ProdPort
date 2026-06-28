@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Alt-Svc: h3=":443"; ma=2592000
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Length: 45856
+Content-Type: text/html
+Date: Sun, 28 Jun 2026 18:29:42 GMT
+Etag: "6e41575ea22b3053c99fdb4505bbf9d5"
+Last-Modified: Thu, 18 Jun 2026 22:33:23 GMT
+Link: <https://framerusercontent.com>; rel="preconnect", <https://framerusercontent.com>; rel="preconnect"; crossorigin=""
+Server: Framer/89e8012
+Server-Timing: region;desc="ca-central-1", cache;desc="not-cached", ssg-status;desc="optimized", version;desc="89e8012", route;dur=1;desc="id=augiA20Il&locale=default", country;desc="CA"
+Strict-Transport-Security: max-age=31536000
+Vary: Accept-Encoding, Accept
+X-Content-Type-Options: nosniff
+
